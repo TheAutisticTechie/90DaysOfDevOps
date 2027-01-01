@@ -10,6 +10,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    assignees:
+      - "TheAutisticTechie"
     open-pull-requests-limit: 5
     groups:
       actions:
@@ -25,6 +27,8 @@ updates:
       - "/2023/day2-ops-code/synchronous/requestor"
     schedule:
       interval: "weekly"
+    assignees:
+      - "TheAutisticTechie"
     open-pull-requests-limit: 5
     groups:
       go-modules:
@@ -55,6 +59,8 @@ updates:
       - "/2023/day2-ops-code/synchronous/requestor"
     schedule:
       interval: "weekly"
+    assignees:
+      - "TheAutisticTechie"
     open-pull-requests-limit: 5
     groups:
       docker-images:
