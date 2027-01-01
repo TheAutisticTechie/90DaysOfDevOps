@@ -1,0 +1,63 @@
+# Dependabot configuration for 90DaysOfDevOps.
+#
+# Directory-based ecosystems are listed explicitly so the translated copies of
+# the 2022 lessons (es, ja, tr, zh_tw) don't get bumped as well - they are
+# copies of the English originals and would just double the pull requests.
+version: 2
+updates:
+  # GitHub Actions used by the nine workflows in .github/workflows
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      actions:
+        patterns:
+          - "*"
+
+  # Go modules for the day 2 ops code samples
+  - package-ecosystem: "gomod"
+    directories:
+      - "/2023/day2-ops-code/async/generator"
+      - "/2023/day2-ops-code/async/requestor"
+      - "/2023/day2-ops-code/synchronous/generator"
+      - "/2023/day2-ops-code/synchronous/requestor"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      go-modules:
+        patterns:
+          - "*"
+
+  # Dockerfiles and compose files used in the 2022 lessons and day 2 ops code
+  - package-ecosystem: "docker"
+    directories:
+      - "/2022/Days/CICD/Jenkins/Pipeline"
+      - "/2022/Days/Containers"
+      - "/2022/Days/Containers/elasticsearch-logstash-kibana"
+      - "/2022/Days/Containers/my_wordpress"
+      - "/2022/Days/Monitoring/Elastic Stack"
+      - "/2022/Days/Monitoring/Elastic Stack/elasticsearch"
+      - "/2022/Days/Monitoring/Elastic Stack/extensions/apm-server"
+      - "/2022/Days/Monitoring/Elastic Stack/extensions/curator"
+      - "/2022/Days/Monitoring/Elastic Stack/extensions/enterprise-search"
+      - "/2022/Days/Monitoring/Elastic Stack/extensions/filebeat"
+      - "/2022/Days/Monitoring/Elastic Stack/extensions/logspout"
+      - "/2022/Days/Monitoring/Elastic Stack/extensions/metricbeat"
+      - "/2022/Days/Monitoring/Elastic Stack/kibana"
+      - "/2022/Days/Monitoring/Elastic Stack/logstash"
+      - "/2022/Days/Monitoring/Elastic Stack/setup"
+      - "/2023/day2-ops-code/async/generator"
+      - "/2023/day2-ops-code/async/requestor"
+      - "/2023/day2-ops-code/synchronous/generator"
+      - "/2023/day2-ops-code/synchronous/requestor"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      docker-images:
+        patterns:
+          - "*"
+
